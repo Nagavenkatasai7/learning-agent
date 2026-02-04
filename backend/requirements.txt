@@ -1,0 +1,27 @@
+# FastAPI and server
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+python-multipart>=0.0.6
+sse-starlette>=1.8.2
+
+# Anthropic Claude
+anthropic>=0.18.1
+
+# Apify for scraping
+apify-client>=1.6.4
+
+# Database and vector store
+chromadb>=0.4.22
+sqlite-utils>=3.35.2
+
+# HTTP client
+httpx>=0.26.0
+aiohttp>=3.9.3
+
+# Utilities
+python-dotenv>=1.0.1
+pydantic>=2.6.1
+pydantic-settings>=2.1.0
+
+# For Wikipedia and other APIs
+beautifulsoup4>=4.12.3
